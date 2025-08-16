@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="rock.css">
+</head>
+<body>
+    <header><h1>Rock Paper & Scissors</h1></header>
+    <div class="box">>
+    <div id="intro">
+    <h2>select your move and have fun !!</h2>
+    </div>
+    <div id="choices">
+        <button onclick="calculate('rock');">Rock</button><br><br>
+        <button onclick="calculate('paper');">Paper</button><br><br>
+        <button onclick="calculate('scissors');">Scissors</button><br><br>
+        <button onclick="calculate('reset');"> reset score</button><br><br>
+    </div>
+    </div>
+    <div class ="box2">
+    <div id="moves">
+        <p style="font-family: sans-serif;"><b>your move:</b>         <span id="yourmove"></span></p>
+        <p style="font-family: sans-serif;"><b>computer's move:</b>   <span id="computersmove"></span></p>
+        <p style="font-family: sans-serif;"><b>result:</b>            <span id="result"></span></p>
+    </div>
+    <div id="score">
+        <h2 style="padding-bottom:10px ;">Score</h2>
+        <pre style="font-family: sans-serif;padding-bottom: 10px;">Wins:   <span id="wins">0</span></pre>
+        <pre style="font-family: sans-serif;padding-bottom: 10px;">Losses: <span id="losses">0</span></pre>
+        <pre style="font-family: sans-serif;padding-bottom: 5%;">Draws:  <span id="draws">0</span></pre>
+    </div>
+    </div>
+    <div class="box3">
+    <footer>&copy;copyright  2025       www.rock.com</footer>
+    </div>
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
